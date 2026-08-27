@@ -1,0 +1,37 @@
+KAFKA PYTHON PROJECT - STEP BY STEP
+
+1. Check requirements.txt
+   ↓
+   Check which Python libraries are required for the project.
+
+2. Install Python Kafka library
+   ↓
+   Install the Kafka library that allows Python to communicate with Kafka.
+
+3. Write producer.py
+   ↓
+   Create Python code that sends messages to the Kafka topic.
+
+4. Run producer.py
+   ↓
+   Start the Python Producer and send a message to Kafka.
+
+5. Verify message in Kafka
+   ↓
+   Check that Kafka received the message successfully.
+
+6. Write consumer.py
+   ↓
+   Create Python code that reads messages from the Kafka topic.
+
+7. Run consumer.py
+   ↓
+   Start the Python Consumer and receive messages from Kafka.
+
+8. Connect PostgreSQL
+   ↓
+   Connect the Python Consumer to the PostgreSQL database.
+
+9. Save messages to database
+   ↓
+   Store the Kafka messages in the PostgreSQL table.
